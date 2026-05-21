@@ -1,0 +1,15 @@
+{
+  "name": "library-system-root",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-web.mjs",
+    "dev:client": "npm --prefix lib-mgmt run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build": "npm --prefix lib-mgmt run build",
+    "tauri:dev": "npm --prefix lib-mgmt exec tauri dev",
+    "tauri:build": "npm --prefix lib-mgmt exec tauri build",
+    "install:app": "npm --prefix lib-mgmt install",
+    "install:server": "npm --prefix server install",
+    "install:all": "npm run install:app && npm run install:server"
+  }
+}
